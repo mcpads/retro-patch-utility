@@ -1,0 +1,17 @@
+/target/
+/out/
+/.DS_Store
+**/.DS_Store
+
+# Generated patch and user-owned game media.
+*.bps
+*.d77
+*.d88
+*.fdd
+*.fdi
+*.gdi
+*.hdm
+*.hdi
+*.iso
+*.nfd
+*.rom
